@@ -1,0 +1,1202 @@
+{
+  "demoPassword": "Demo@123",
+  "users": [
+    {
+      "fullName": "Aarav Mehta",
+      "email": "aarav@reloop.demo",
+      "phone": "9876543210",
+      "city": "Bengaluru",
+      "college": "ReLoop Campus",
+      "trustScore": 94,
+      "verified": true,
+      "avatarUrl": "https://i.pravatar.cc/240?img=12"
+    },
+    {
+      "fullName": "Nisha Rao",
+      "email": "nisha@reloop.demo",
+      "phone": "9876501234",
+      "city": "Bengaluru",
+      "college": "DSATM Campus",
+      "trustScore": 96,
+      "verified": true,
+      "avatarUrl": "https://i.pravatar.cc/240?img=47"
+    },
+    {
+      "fullName": "Kabir Shah",
+      "email": "kabir@reloop.demo",
+      "phone": "9988776655",
+      "city": "Mysuru",
+      "college": "Open Community",
+      "trustScore": 84,
+      "verified": false,
+      "avatarUrl": "https://i.pravatar.cc/240?img=15"
+    },
+    {
+      "fullName": "Isha Kulkarni",
+      "email": "isha@reloop.demo",
+      "phone": "9988123456",
+      "city": "Bengaluru",
+      "college": "PES University",
+      "trustScore": 91,
+      "verified": true,
+      "avatarUrl": "https://i.pravatar.cc/240?img=32"
+    },
+    {
+      "fullName": "Rohan Verma",
+      "email": "rohan@reloop.demo",
+      "phone": "9740011223",
+      "city": "Mangaluru",
+      "college": "Manipal Campus",
+      "trustScore": 87,
+      "verified": true,
+      "avatarUrl": "https://i.pravatar.cc/240?img=11"
+    },
+    {
+      "fullName": "Priya Nair",
+      "email": "priya@reloop.demo",
+      "phone": "9900112233",
+      "city": "Bengaluru",
+      "college": "RV College",
+      "trustScore": 93,
+      "verified": true,
+      "avatarUrl": "https://i.pravatar.cc/240?img=44"
+    },
+    {
+      "fullName": "Arjun Shetty",
+      "email": "arjun@reloop.demo",
+      "phone": "9845012345",
+      "city": "Hubballi",
+      "college": "KLE Tech Campus",
+      "trustScore": 81,
+      "verified": false,
+      "avatarUrl": "https://i.pravatar.cc/240?img=13"
+    },
+    {
+      "fullName": "Meera Iyer",
+      "email": "meera@reloop.demo",
+      "phone": "9790012345",
+      "city": "Chennai",
+      "college": "Open Community",
+      "trustScore": 89,
+      "verified": true,
+      "avatarUrl": "https://i.pravatar.cc/240?img=49"
+    }
+  ],
+  "products": [
+    {
+      "sellerEmail": "aarav@reloop.demo",
+      "category": "Electronics",
+      "name": "MacBook Air M1 8GB / 256GB",
+      "description": "Space Grey MacBook Air with M1 processor. Used mainly for college assignments and coding. Battery health is 88%, keyboard and display are flawless, and the original 30W charger is included. No liquid damage or major repairs.",
+      "condition": "EXCELLENT",
+      "originalPrice": 92900,
+      "askingPrice": 46900,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "ReLoop Campus",
+      "purchaseYear": 2023,
+      "viewCount": 286,
+      "daysAgo": 2,
+      "conditionDetails": {
+        "Processor": "Apple M1",
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Battery health": "88%",
+        "Accessories": "Original charger",
+        "Visible damage": "Tiny edge mark"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "nisha@reloop.demo",
+      "category": "Electronics",
+      "name": "Sony WH-1000XM4 Headphones",
+      "description": "Premium wireless noise-cancelling headphones with clean ear cushions and strong battery backup. Includes hard carrying case, Type-C charging cable and airplane adapter. Bluetooth, touch controls and microphone work properly.",
+      "condition": "EXCELLENT",
+      "originalPrice": 24990,
+      "askingPrice": 12900,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "DSATM Campus",
+      "purchaseYear": 2024,
+      "viewCount": 241,
+      "daysAgo": 4,
+      "conditionDetails": {
+        "Working status": "Fully working",
+        "Battery backup": "Around 24 hours",
+        "Accessories": "Case, cable, adapter",
+        "Visible damage": "Light scratches on case",
+        "Repairs": "None"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "rohan@reloop.demo",
+      "category": "Electronics",
+      "name": "Canon EOS 1500D Camera Kit",
+      "description": "Beginner-friendly DSLR with 18–55 mm kit lens. Shutter count is approximately 9,500. Sensor, autofocus, flash and video recording are working correctly. Includes battery, charger, strap and 32 GB memory card.",
+      "condition": "GOOD",
+      "originalPrice": 38995,
+      "askingPrice": 22900,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Mangaluru",
+      "college": "Manipal Campus",
+      "purchaseYear": 2022,
+      "viewCount": 194,
+      "daysAgo": 8,
+      "conditionDetails": {
+        "Shutter count": "Approx. 9,500",
+        "Lens": "18–55 mm kit lens",
+        "Accessories": "Battery, charger, strap, 32 GB card",
+        "Visible damage": "Minor body marks",
+        "Repairs": "None"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "kabir@reloop.demo",
+      "category": "Mobile Phones",
+      "name": "OnePlus Nord 2 5G 128GB",
+      "description": "Blue Haze model with 8 GB RAM and 128 GB storage. Display, cameras, fingerprint sensor and speakers work properly. Comes with original 65W charger and a protective case. Battery lasts a full college day.",
+      "condition": "GOOD",
+      "originalPrice": 29999,
+      "askingPrice": 11800,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Mysuru",
+      "college": "Open Community",
+      "purchaseYear": 2022,
+      "viewCount": 217,
+      "daysAgo": 5,
+      "conditionDetails": {
+        "RAM": "8 GB",
+        "Storage": "128 GB",
+        "Battery": "Good",
+        "Accessories": "Original charger and case",
+        "Visible damage": "Small frame scratches",
+        "Repairs": "Screen replaced at authorised centre"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "isha@reloop.demo",
+      "category": "Mobile Phones",
+      "name": "Apple iPhone 12 128GB",
+      "description": "Black iPhone 12 with 128 GB storage and 85% battery health. Face ID, True Tone, cameras and speakers work. Includes Lightning cable and two cases. Device is signed out of iCloud and ready for setup.",
+      "condition": "EXCELLENT",
+      "originalPrice": 64900,
+      "askingPrice": 28900,
+      "listingType": "BOTH",
+      "negotiable": false,
+      "city": "Bengaluru",
+      "college": "PES University",
+      "purchaseYear": 2023,
+      "viewCount": 322,
+      "daysAgo": 1,
+      "conditionDetails": {
+        "Storage": "128 GB",
+        "Battery health": "85%",
+        "Face ID": "Working",
+        "Accessories": "Cable and two cases",
+        "Visible damage": "Very light screen marks",
+        "Repairs": "None"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1603899122634-f086ca5f5ddd?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "priya@reloop.demo",
+      "category": "Mobile Phones",
+      "name": "Samsung Galaxy S21 FE 5G",
+      "description": "Graphite 8/128 GB model in excellent everyday condition. AMOLED display, cameras, NFC and fingerprint sensor work correctly. Includes original box, Type-C cable and Spigen case.",
+      "condition": "EXCELLENT",
+      "originalPrice": 54999,
+      "askingPrice": 21900,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "RV College",
+      "purchaseYear": 2023,
+      "viewCount": 168,
+      "daysAgo": 11,
+      "conditionDetails": {
+        "RAM": "8 GB",
+        "Storage": "128 GB",
+        "Battery": "Good",
+        "Accessories": "Box, cable, premium case",
+        "Visible damage": "None with case on",
+        "Repairs": "None"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1603899122634-f086ca5f5ddd?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "nisha@reloop.demo",
+      "category": "Books",
+      "name": "Data Science Reference Book Set",
+      "description": "Set of four textbooks covering Python programming, probability and statistics, machine learning and database systems. All books are complete; selected chapters contain neat pencil notes and highlighting. Ideal for CSE and Data Science students.",
+      "condition": "GOOD",
+      "originalPrice": 5200,
+      "askingPrice": 2100,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "DSATM Campus",
+      "purchaseYear": 2025,
+      "viewCount": 146,
+      "daysAgo": 3,
+      "conditionDetails": {
+        "Number of books": "4",
+        "Edition": "Recent editions",
+        "Markings": "Pencil notes and highlights",
+        "Missing pages": "None",
+        "Included": "Bookmarks and formula sheets"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "arjun@reloop.demo",
+      "category": "Books",
+      "name": "Engineering Semester Exam Bundle",
+      "description": "Complete exam-preparation bundle containing DBMS, Computer Networks, Advanced Java, Design and Analysis of Algorithms and Mathematics notes. Includes solved question papers and handwritten summary sheets.",
+      "condition": "GOOD",
+      "originalPrice": 3200,
+      "askingPrice": 1250,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Hubballi",
+      "college": "KLE Tech Campus",
+      "purchaseYear": 2025,
+      "viewCount": 97,
+      "daysAgo": 7,
+      "conditionDetails": {
+        "Subjects": "5",
+        "Contents": "Textbooks, notes and solved papers",
+        "Markings": "Moderate",
+        "Missing pages": "None",
+        "Language": "English"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "meera@reloop.demo",
+      "category": "Books",
+      "name": "Classic Novels Collection – 12 Books",
+      "description": "A curated collection of twelve popular English novels in mixed paperback editions. Spines are intact and pages are clean. Suitable for readers, gifting or starting a small personal library.",
+      "condition": "EXCELLENT",
+      "originalPrice": 4800,
+      "askingPrice": 1900,
+      "listingType": "SELL",
+      "negotiable": false,
+      "city": "Chennai",
+      "college": "Open Community",
+      "purchaseYear": 2024,
+      "viewCount": 84,
+      "daysAgo": 14,
+      "conditionDetails": {
+        "Number of books": "12",
+        "Binding": "Paperback",
+        "Condition": "Clean pages and firm spines",
+        "Markings": "None",
+        "Genre": "Classic and contemporary fiction"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "aarav@reloop.demo",
+      "category": "Furniture",
+      "name": "Minimal Wooden Study Desk",
+      "description": "Compact engineered-wood study desk with cable opening, lower shelf and a wide writing surface. It is stable, easy to dismantle and suitable for a bedroom or hostel room. Pickup preferred.",
+      "condition": "EXCELLENT",
+      "originalPrice": 7200,
+      "askingPrice": 3400,
+      "listingType": "EXCHANGE",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "ReLoop Campus",
+      "purchaseYear": 2025,
+      "viewCount": 176,
+      "daysAgo": 6,
+      "conditionDetails": {
+        "Material": "Engineered wood",
+        "Dimensions": "100 × 50 × 75 cm",
+        "Assembly": "Can be dismantled",
+        "Visible damage": "Small mark near back edge",
+        "Included": "All bolts and fittings"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "priya@reloop.demo",
+      "category": "Furniture",
+      "name": "Ergonomic Mesh Office Chair",
+      "description": "Height-adjustable office chair with breathable mesh back, lumbar support, tilt lock and smooth wheels. Used for eight months in a smoke-free home. All mechanisms work correctly.",
+      "condition": "LIKE_NEW",
+      "originalPrice": 11999,
+      "askingPrice": 7200,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "RV College",
+      "purchaseYear": 2025,
+      "viewCount": 231,
+      "daysAgo": 2,
+      "conditionDetails": {
+        "Material": "Mesh and metal",
+        "Adjustments": "Height, tilt and armrests",
+        "Wheels": "Smooth",
+        "Visible damage": "None",
+        "Assembly": "Fully assembled"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1538688423619-a81d3f23454b?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "kabir@reloop.demo",
+      "category": "Furniture",
+      "name": "Five-Shelf Bookshelf",
+      "description": "Tall open bookshelf with five strong shelves. Suitable for books, decor or storage boxes. Minor cosmetic wear on one corner, but the structure is firm and level.",
+      "condition": "GOOD",
+      "originalPrice": 5600,
+      "askingPrice": 2400,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Mysuru",
+      "college": "Open Community",
+      "purchaseYear": 2023,
+      "viewCount": 73,
+      "daysAgo": 16,
+      "conditionDetails": {
+        "Material": "Laminated wood",
+        "Shelves": "5",
+        "Dimensions": "160 × 60 × 28 cm",
+        "Visible damage": "Minor corner wear",
+        "Pickup": "Buyer pickup required"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1538688423619-a81d3f23454b?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "isha@reloop.demo",
+      "category": "Fashion",
+      "name": "Pastel Pink Party Lehenga Set",
+      "description": "Soft pastel-pink lehenga with matching blouse and lightweight dupatta. Worn once for a family function and professionally dry-cleaned. Detailed thread work is intact with no stains or tears.",
+      "condition": "LIKE_NEW",
+      "originalPrice": 9500,
+      "askingPrice": 4600,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "PES University",
+      "purchaseYear": 2025,
+      "viewCount": 204,
+      "daysAgo": 4,
+      "conditionDetails": {
+        "Size": "M",
+        "Waist": "Adjustable up to 32 inches",
+        "Includes": "Lehenga, blouse and dupatta",
+        "Alterations": "Minor blouse adjustment",
+        "Cleaning": "Dry-cleaned"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "meera@reloop.demo",
+      "category": "Fashion",
+      "name": "Levi’s Blue Denim Jacket",
+      "description": "Original medium-wash denim jacket with metal buttons and two front pockets. Comfortable regular fit. Used a few times and stored carefully. No colour bleeding, tears or missing buttons.",
+      "condition": "EXCELLENT",
+      "originalPrice": 4999,
+      "askingPrice": 2200,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Chennai",
+      "college": "Open Community",
+      "purchaseYear": 2024,
+      "viewCount": 118,
+      "daysAgo": 10,
+      "conditionDetails": {
+        "Size": "M",
+        "Fit": "Regular",
+        "Material": "Denim",
+        "Visible damage": "None",
+        "Wash care": "Machine washable"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "rohan@reloop.demo",
+      "category": "Fashion",
+      "name": "Men’s Navy Formal Blazer",
+      "description": "Tailored navy-blue blazer suitable for interviews, presentations and formal events. Clean lining, functioning buttons and no stains. Recently dry-cleaned.",
+      "condition": "EXCELLENT",
+      "originalPrice": 6990,
+      "askingPrice": 2900,
+      "listingType": "SELL",
+      "negotiable": false,
+      "city": "Mangaluru",
+      "college": "Manipal Campus",
+      "purchaseYear": 2024,
+      "viewCount": 61,
+      "daysAgo": 18,
+      "conditionDetails": {
+        "Size": "40",
+        "Fit": "Slim",
+        "Material": "Poly-viscose blend",
+        "Includes": "Garment cover",
+        "Alterations": "Sleeve shortened slightly"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "priya@reloop.demo",
+      "category": "Home Appliances",
+      "name": "Philips Air Fryer 4.1L",
+      "description": "Digital air fryer with rapid-air cooking, adjustable temperature and timer. Basket coating is intact and the appliance heats evenly. Used occasionally for snacks. Includes user manual.",
+      "condition": "EXCELLENT",
+      "originalPrice": 10995,
+      "askingPrice": 6200,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "RV College",
+      "purchaseYear": 2024,
+      "viewCount": 189,
+      "daysAgo": 5,
+      "conditionDetails": {
+        "Capacity": "4.1 litres",
+        "Power": "1400 W",
+        "Working status": "Fully working",
+        "Accessories": "Basket and manual",
+        "Visible damage": "Minor marks on outer body"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "arjun@reloop.demo",
+      "category": "Home Appliances",
+      "name": "Prestige Mixer Grinder 750W",
+      "description": "Three-jar mixer grinder suitable for chutneys, spices and juices. Motor runs smoothly and all jar blades are sharp. One jar lid has light staining but seals correctly.",
+      "condition": "GOOD",
+      "originalPrice": 5295,
+      "askingPrice": 2450,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Hubballi",
+      "college": "KLE Tech Campus",
+      "purchaseYear": 2023,
+      "viewCount": 92,
+      "daysAgo": 12,
+      "conditionDetails": {
+        "Power": "750 W",
+        "Jars": "3",
+        "Working status": "Fully working",
+        "Accessories": "All jars and lids",
+        "Repairs": "Power cord replaced"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "nisha@reloop.demo",
+      "category": "Home Appliances",
+      "name": "Portable Induction Cooktop",
+      "description": "Compact 1600W induction cooktop with preset cooking modes, timer and touch controls. Ideal for hostel or rented accommodation. Includes compatible stainless-steel saucepan.",
+      "condition": "LIKE_NEW",
+      "originalPrice": 4200,
+      "askingPrice": 2600,
+      "listingType": "SELL",
+      "negotiable": false,
+      "city": "Bengaluru",
+      "college": "DSATM Campus",
+      "purchaseYear": 2025,
+      "viewCount": 139,
+      "daysAgo": 7,
+      "conditionDetails": {
+        "Power": "1600 W",
+        "Working status": "Fully working",
+        "Included": "Cooktop and saucepan",
+        "Visible damage": "None",
+        "Warranty": "Three months remaining"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "kabir@reloop.demo",
+      "category": "Sports Equipment",
+      "name": "Li-Ning Badminton Racket Pair",
+      "description": "Pair of lightweight graphite rackets with full covers. Both frames are straight and grips were recently replaced. One racket has a fresh BG65 string at medium tension.",
+      "condition": "EXCELLENT",
+      "originalPrice": 6800,
+      "askingPrice": 3400,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Mysuru",
+      "college": "Open Community",
+      "purchaseYear": 2024,
+      "viewCount": 131,
+      "daysAgo": 9,
+      "conditionDetails": {
+        "Quantity": "2 rackets",
+        "Material": "Graphite",
+        "Strings": "Good condition",
+        "Accessories": "Two full covers",
+        "Visible damage": "Small paint chips"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "rohan@reloop.demo",
+      "category": "Sports Equipment",
+      "name": "Adjustable Dumbbell Set 20kg",
+      "description": "Home-workout dumbbell kit with spin-lock bars, weight plates and joining rod for barbell exercises. Plates are rust-free and locks tighten properly.",
+      "condition": "GOOD",
+      "originalPrice": 5200,
+      "askingPrice": 3100,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Mangaluru",
+      "college": "Manipal Campus",
+      "purchaseYear": 2023,
+      "viewCount": 162,
+      "daysAgo": 6,
+      "conditionDetails": {
+        "Total weight": "20 kg",
+        "Contents": "Plates, two bars, joining rod and locks",
+        "Material": "PVC coated",
+        "Visible damage": "Normal usage marks",
+        "Pickup": "Preferred"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "meera@reloop.demo",
+      "category": "Sports Equipment",
+      "name": "Yoga Mat and Fitness Kit",
+      "description": "Complete beginner fitness set with 8 mm yoga mat, resistance bands, skipping rope, yoga strap and carry bag. Cleaned after each use and lightly used.",
+      "condition": "LIKE_NEW",
+      "originalPrice": 2900,
+      "askingPrice": 1550,
+      "listingType": "SELL",
+      "negotiable": false,
+      "city": "Chennai",
+      "college": "Open Community",
+      "purchaseYear": 2025,
+      "viewCount": 75,
+      "daysAgo": 15,
+      "conditionDetails": {
+        "Mat thickness": "8 mm",
+        "Includes": "Mat, bands, rope, strap and bag",
+        "Cleanliness": "Sanitised",
+        "Visible damage": "None",
+        "Suitable for": "Yoga and home workouts"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "kabir@reloop.demo",
+      "category": "Vehicles & Accessories",
+      "name": "Firefox 21-Speed Mountain Bicycle",
+      "description": "Geared mountain bicycle with front suspension and recently serviced brakes. Tyres hold air well and all gears shift correctly. Suitable for campus travel and weekend rides.",
+      "condition": "GOOD",
+      "originalPrice": 18500,
+      "askingPrice": 8700,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Mysuru",
+      "college": "Open Community",
+      "purchaseYear": 2023,
+      "viewCount": 267,
+      "daysAgo": 3,
+      "conditionDetails": {
+        "Gears": "21 speed",
+        "Frame size": "18 inches",
+        "Brakes": "Recently serviced",
+        "Tyres": "Good tread",
+        "Accessories": "Bottle holder and lock"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1529422643029-d4585747aaf2?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "arjun@reloop.demo",
+      "category": "Vehicles & Accessories",
+      "name": "ISI Full-Face Motorcycle Helmet",
+      "description": "Matte-black full-face helmet with clear visor and removable washable padding. No accident impact or shell cracks. Selling because the size is slightly loose.",
+      "condition": "EXCELLENT",
+      "originalPrice": 3999,
+      "askingPrice": 1900,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Hubballi",
+      "college": "KLE Tech Campus",
+      "purchaseYear": 2024,
+      "viewCount": 102,
+      "daysAgo": 13,
+      "conditionDetails": {
+        "Size": "L",
+        "Certification": "ISI",
+        "Visor": "Clear, scratch-free",
+        "Impact history": "None",
+        "Included": "Helmet bag"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "aarav@reloop.demo",
+      "category": "Vehicles & Accessories",
+      "name": "Portable Tyre Inflator and Car Vacuum",
+      "description": "Compact 12V kit containing a digital tyre inflator and handheld car vacuum. Both connect to the car socket and work correctly. Includes nozzles and storage pouch.",
+      "condition": "EXCELLENT",
+      "originalPrice": 5600,
+      "askingPrice": 2950,
+      "listingType": "SELL",
+      "negotiable": false,
+      "city": "Bengaluru",
+      "college": "ReLoop Campus",
+      "purchaseYear": 2024,
+      "viewCount": 88,
+      "daysAgo": 17,
+      "conditionDetails": {
+        "Voltage": "12V",
+        "Working status": "Fully working",
+        "Included": "Inflator, vacuum, nozzles and pouch",
+        "Visible damage": "None",
+        "Cable length": "Approx. 3 metres"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1529422643029-d4585747aaf2?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "rohan@reloop.demo",
+      "category": "Musical Instruments",
+      "name": "Yamaha F310 Acoustic Guitar",
+      "description": "Full-size acoustic guitar with warm tone and comfortable action. Neck is straight, tuning pegs hold properly and strings were recently changed. Includes padded gig bag, picks and capo.",
+      "condition": "EXCELLENT",
+      "originalPrice": 12990,
+      "askingPrice": 7200,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Mangaluru",
+      "college": "Manipal Campus",
+      "purchaseYear": 2023,
+      "viewCount": 211,
+      "daysAgo": 4,
+      "conditionDetails": {
+        "Size": "Full size",
+        "Strings": "Recently changed",
+        "Neck": "Straight",
+        "Accessories": "Padded bag, capo and picks",
+        "Visible damage": "Small scratch on back"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "isha@reloop.demo",
+      "category": "Musical Instruments",
+      "name": "Casio 61-Key Electronic Keyboard",
+      "description": "61-key beginner keyboard with rhythms, tones, learning mode and music stand. All keys and speakers work. Includes power adapter and printed song book.",
+      "condition": "GOOD",
+      "originalPrice": 14995,
+      "askingPrice": 7600,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "PES University",
+      "purchaseYear": 2022,
+      "viewCount": 124,
+      "daysAgo": 12,
+      "conditionDetails": {
+        "Keys": "61",
+        "Working status": "All keys working",
+        "Included": "Adapter, stand and song book",
+        "Visible damage": "Minor surface marks",
+        "Battery mode": "Working"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "priya@reloop.demo",
+      "category": "Musical Instruments",
+      "name": "Mahalo Soprano Ukulele",
+      "description": "Bright-finish soprano ukulele with soft carry bag and tuner. Easy action and stable tuning make it suitable for beginners. Used for a short course only.",
+      "condition": "LIKE_NEW",
+      "originalPrice": 4200,
+      "askingPrice": 2300,
+      "listingType": "EXCHANGE",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "RV College",
+      "purchaseYear": 2025,
+      "viewCount": 64,
+      "daysAgo": 19,
+      "conditionDetails": {
+        "Size": "Soprano",
+        "Strings": "Excellent",
+        "Included": "Bag and tuner",
+        "Visible damage": "None",
+        "Suitable for": "Beginners"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "nisha@reloop.demo",
+      "category": "Stationery",
+      "name": "Engineering Drawing and Drafting Kit",
+      "description": "Complete drafting kit with mini drafter, compass box, set squares, scale set, drawing clips and A3 storage tube. All instruments are clean and accurate.",
+      "condition": "EXCELLENT",
+      "originalPrice": 2800,
+      "askingPrice": 1450,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "DSATM Campus",
+      "purchaseYear": 2025,
+      "viewCount": 91,
+      "daysAgo": 8,
+      "conditionDetails": {
+        "Includes": "Mini drafter, compass, set squares, scales and tube",
+        "Missing items": "None",
+        "Visible damage": "None",
+        "Suitable for": "Engineering graphics"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "meera@reloop.demo",
+      "category": "Stationery",
+      "name": "Premium Journal and Pen Set",
+      "description": "Unused hardcover journal, weekly planner, sticky-note pack and metal roller pen in a gift box. Suitable for productivity planning or gifting.",
+      "condition": "LIKE_NEW",
+      "originalPrice": 2100,
+      "askingPrice": 1150,
+      "listingType": "SELL",
+      "negotiable": false,
+      "city": "Chennai",
+      "college": "Open Community",
+      "purchaseYear": 2026,
+      "viewCount": 58,
+      "daysAgo": 1,
+      "conditionDetails": {
+        "Condition": "Unused",
+        "Includes": "Journal, planner, notes and pen",
+        "Pages": "Undated",
+        "Packaging": "Original gift box",
+        "Visible damage": "None"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "arjun@reloop.demo",
+      "category": "Stationery",
+      "name": "Casio Scientific Calculator FX-991EX",
+      "description": "Original ClassWiz scientific calculator with protective slide cover. Display, solar charging and all keys work. Permitted for many engineering calculations and exams subject to institutional rules.",
+      "condition": "GOOD",
+      "originalPrice": 1595,
+      "askingPrice": 850,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Hubballi",
+      "college": "KLE Tech Campus",
+      "purchaseYear": 2023,
+      "viewCount": 173,
+      "daysAgo": 5,
+      "conditionDetails": {
+        "Model": "FX-991EX",
+        "Working status": "Fully working",
+        "Cover": "Included",
+        "Visible damage": "Keypad usage marks",
+        "Battery": "Working"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "aarav@reloop.demo",
+      "category": "Collectibles",
+      "name": "Marvel Superhero Figure Set",
+      "description": "Set of six display figures featuring popular superhero characters. Figures stand properly and include detachable bases. Used only for shelf display.",
+      "condition": "EXCELLENT",
+      "originalPrice": 4500,
+      "askingPrice": 2600,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "ReLoop Campus",
+      "purchaseYear": 2024,
+      "viewCount": 116,
+      "daysAgo": 10,
+      "conditionDetails": {
+        "Quantity": "6 figures",
+        "Material": "PVC",
+        "Packaging": "No original boxes",
+        "Missing parts": "None",
+        "Visible damage": "None"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1594787318286-3d835c1d207f?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "meera@reloop.demo",
+      "category": "Collectibles",
+      "name": "Indian Commemorative Coin Album",
+      "description": "Organised album of Indian commemorative coins from different years and denominations. Includes labelled sleeves and a printed checklist. Sold as a hobby collection, not as investment advice.",
+      "condition": "GOOD",
+      "originalPrice": 6200,
+      "askingPrice": 3900,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Chennai",
+      "college": "Open Community",
+      "purchaseYear": 2021,
+      "viewCount": 78,
+      "daysAgo": 20,
+      "conditionDetails": {
+        "Approximate pieces": "45",
+        "Storage": "Labelled album sleeves",
+        "Authenticity": "Collected from circulation and exhibitions",
+        "Visible damage": "Natural age marks",
+        "Includes": "Checklist"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1594787318286-3d835c1d207f?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1607453998774-d533f65dac99?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "isha@reloop.demo",
+      "category": "Collectibles",
+      "name": "Pokémon Trading Card Starter Collection",
+      "description": "Starter collection containing common, uncommon and a few holographic cards stored in protective sleeves. Includes binder and deck box. Card list can be shared in chat.",
+      "condition": "EXCELLENT",
+      "originalPrice": 5400,
+      "askingPrice": 3200,
+      "listingType": "EXCHANGE",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "PES University",
+      "purchaseYear": 2024,
+      "viewCount": 137,
+      "daysAgo": 9,
+      "conditionDetails": {
+        "Approximate cards": "110",
+        "Holographic cards": "8",
+        "Storage": "Binder sleeves and deck box",
+        "Condition": "Mostly near mint",
+        "Language": "English"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1607453998774-d533f65dac99?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "priya@reloop.demo",
+      "category": "Other",
+      "name": "Fastrack Analog Wrist Watch",
+      "description": "Minimal black-dial wrist watch with stainless-steel strap. Timekeeping is accurate and the battery was replaced recently. Includes original box and spare strap links.",
+      "condition": "EXCELLENT",
+      "originalPrice": 3995,
+      "askingPrice": 1900,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "RV College",
+      "purchaseYear": 2024,
+      "viewCount": 143,
+      "daysAgo": 6,
+      "conditionDetails": {
+        "Display": "Analog",
+        "Strap": "Stainless steel",
+        "Battery": "Recently replaced",
+        "Water exposure": "None",
+        "Included": "Box and spare links"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "rohan@reloop.demo",
+      "category": "Other",
+      "name": "Wildcraft 45L Travel Backpack",
+      "description": "Durable travel backpack with laptop sleeve, rain cover, padded straps and multiple compartments. Zippers work smoothly and there are no tears.",
+      "condition": "GOOD",
+      "originalPrice": 4999,
+      "askingPrice": 2350,
+      "listingType": "BOTH",
+      "negotiable": true,
+      "city": "Mangaluru",
+      "college": "Manipal Campus",
+      "purchaseYear": 2023,
+      "viewCount": 109,
+      "daysAgo": 15,
+      "conditionDetails": {
+        "Capacity": "45 litres",
+        "Includes": "Integrated rain cover",
+        "Laptop sleeve": "Up to 15.6 inches",
+        "Visible damage": "Minor base scuffs",
+        "Zippers": "All working"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "nisha@reloop.demo",
+      "category": "Other",
+      "name": "18-Inch LED Ring Light with Tripod",
+      "description": "Dimmable ring light with adjustable colour temperature, phone holder, remote shutter and tall tripod. Useful for content creation, online classes and product photography.",
+      "condition": "LIKE_NEW",
+      "originalPrice": 6500,
+      "askingPrice": 3900,
+      "listingType": "SELL",
+      "negotiable": false,
+      "city": "Bengaluru",
+      "college": "DSATM Campus",
+      "purchaseYear": 2025,
+      "viewCount": 196,
+      "daysAgo": 3,
+      "conditionDetails": {
+        "Diameter": "18 inches",
+        "Modes": "Warm, neutral and cool",
+        "Included": "Tripod, adapter, phone holder and remote",
+        "Working status": "Fully working",
+        "Visible damage": "None"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "sellerEmail": "aarav@reloop.demo",
+      "category": "Electronics",
+      "name": "Dell Inspiron 14 Laptop – Completed Sale",
+      "description": "Historical demonstration listing used to populate completed transactions and sustainability analytics.",
+      "condition": "GOOD",
+      "originalPrice": 62000,
+      "askingPrice": 28500,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "ReLoop Campus",
+      "purchaseYear": 2022,
+      "viewCount": 354,
+      "daysAgo": 85,
+      "conditionDetails": {
+        "Status note": "Completed demo transaction",
+        "Accessories": "Charger",
+        "Working status": "Fully working"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "SOLD"
+    },
+    {
+      "sellerEmail": "nisha@reloop.demo",
+      "category": "Books",
+      "name": "GATE CSE Preparation Set – Completed Sale",
+      "description": "Historical demonstration listing containing a completed purchase and verified review.",
+      "condition": "GOOD",
+      "originalPrice": 7800,
+      "askingPrice": 3500,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "DSATM Campus",
+      "purchaseYear": 2023,
+      "viewCount": 221,
+      "daysAgo": 72,
+      "conditionDetails": {
+        "Status note": "Completed demo transaction",
+        "Books": "7",
+        "Missing pages": "None"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "SOLD"
+    },
+    {
+      "sellerEmail": "kabir@reloop.demo",
+      "category": "Vehicles & Accessories",
+      "name": "City Bicycle – Completed Exchange",
+      "description": "Historical exchange listing used for dashboard analytics and review verification.",
+      "condition": "GOOD",
+      "originalPrice": 12000,
+      "askingPrice": 6000,
+      "listingType": "EXCHANGE",
+      "negotiable": true,
+      "city": "Mysuru",
+      "college": "Open Community",
+      "purchaseYear": 2022,
+      "viewCount": 298,
+      "daysAgo": 110,
+      "conditionDetails": {
+        "Status note": "Completed demo exchange",
+        "Working status": "Fully working",
+        "Repairs": "Serviced"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "EXCHANGED"
+    },
+    {
+      "sellerEmail": "isha@reloop.demo",
+      "category": "Fashion",
+      "name": "Designer Saree – Completed Sale",
+      "description": "Historical listing used to demonstrate completed transactions, reviews and estimated savings.",
+      "condition": "EXCELLENT",
+      "originalPrice": 9500,
+      "askingPrice": 4200,
+      "listingType": "SELL",
+      "negotiable": true,
+      "city": "Bengaluru",
+      "college": "PES University",
+      "purchaseYear": 2024,
+      "viewCount": 177,
+      "daysAgo": 55,
+      "conditionDetails": {
+        "Status note": "Completed demo transaction",
+        "Cleaning": "Dry-cleaned",
+        "Visible damage": "None"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=82",
+        "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=82"
+      ],
+      "status": "SOLD"
+    }
+  ]
+}

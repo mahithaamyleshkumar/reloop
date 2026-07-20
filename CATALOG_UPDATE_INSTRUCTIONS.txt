@@ -1,0 +1,48 @@
+RELOOP RICH CATALOGUE UPDATE
+============================
+
+This update adds realistic, preloaded marketplace data and advanced filters.
+
+FOR AN EXISTING WORKING RELOOP PROJECT
+--------------------------------------
+1. Stop the server with Ctrl + C.
+2. Extract ReLoop_Rich_Catalog_Update.zip.
+3. Copy the extracted folders/files into your existing reloop folder.
+4. Choose Replace the files in the destination when Windows asks.
+5. Do not delete or replace your existing .env file.
+6. Open PowerShell in the reloop folder.
+7. Run:
+
+   npm run db:catalog
+   npm run dev
+
+8. Open http://localhost:3000
+
+WHAT IS ADDED
+-------------
+- 8 demo users
+- 40 products with full descriptions and condition details
+- 2 photographs for every product
+- 36 available products across all 12 categories
+- 4 completed historical listings for reviews and analytics
+- Wishlist, notification, transaction and review sample data
+- College/community filter
+- Purchase-year filter
+- Minimum seller trust filter
+- Negotiable-only filter
+- Verified-seller filter
+- Up to 60 products displayed at once
+- Popular sample products on the homepage
+
+DEMO LOGIN
+----------
+Any demo email shown in data/demoCatalog.json
+Password: Demo@123
+
+IMPORTANT
+---------
+The catalogue script is safe to run again. It updates the demonstration records
+instead of creating duplicate copies.
+
+Sample photographs use remote image links, so internet access is required to
+show them. User-uploaded product images continue to be stored locally.
