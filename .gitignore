@@ -1,6 +1,28 @@
+# Installed packages
 node_modules/
+
+# Environment variables and passwords
 .env
-public/uploads/*
-!public/uploads/.gitkeep
+.env.local
+.env.development@
+.env.production
+
+# Keep the example configuration
+!.env.example
+
+# Logs
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Operating system files
 .DS_Store
+Thumbs.db
+
+# VS Code personal settings
+.vscode/
+
+# Build and test output
+dist/
+coverage/
